@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-dotenv
+sqlalchemy
+psycopg2-binary
+pandas
+requests
+pdfplumber
+python-docx
+plotly
+python-multipart
+google-generativeai
